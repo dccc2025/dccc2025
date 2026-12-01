@@ -70,16 +70,17 @@ OVOK (One Video to Kinetics) is a recursive, self-improving agentic framework fo
 <td>
 <b>GaIR-Agent: Gaussian Inverse Rendering via Closed-Loop Reasoning and Physical Refinement</b><br>
 <em>Siming Li<sup>&#42;</sup>, Renkai Luo<sup>&#42;</sup>, <b>Cheng Dai</b>, Guanfeng Tang, Hao Zhao</em><br>
-GaIR-Agent is the first agentic framework for Gaussian inverse rendering, coupling visual reasoning with physically based optimization. It reaches state-of-the-art relighting on FIPT-Synthetic and NeuSky Synthetic, outperforming external baselines in PSNR, LPIPS, and MAE, and cuts material-target generation time by 85.6% indoors and 90.2% outdoors versus the non-agentic pipeline.
+GaIR-Agent is an agentic framework for Gaussian inverse rendering that couples visual reasoning with physically based optimization.
 </td>
 </tr>
 </table>
 <table width="100%">
 <tr>
 <td>
-<b>IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction</b><br>
+<b><a href="https://arxiv.org/pdf/2611.41178">IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction</a></b><br>
 <em>Guanfeng Tang<sup>&#42;</sup>, Renkai Luo<sup>&#42;</sup>, <b>Cheng Dai</b>, Siming Li, Hao Zhao</em><br>
-IGGLoop unifies instance segmentation, tracking, Gaussian reconstruction, and motion estimation for feed-forward 4D driving scenes. It is competitive on Waymo, nuScenes, and Argoverse 2, with a 2.57% PSNR gain on Waymo over the state-of-the-art pose-free baseline, 6.4% of that baseline's parameters, and a 3.45× speedup; recovered assets support independent insertion, removal, and repositioning.
+IGGLoop unifies instance segmentation, tracking, Gaussian reconstruction, and motion estimation for feed-forward 4D driving scenes, and recovered assets can be independently inserted, removed, or repositioned.<br>
+<a href="https://arxiv.org/pdf/2611.41178">Paper</a> · <a href="https://github.com/Crist-123/IGGLoop">Code</a>
 </td>
 </tr>
 </table>
