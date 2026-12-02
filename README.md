@@ -18,7 +18,7 @@
 <table width="100%">
 <tr>
 <td>
-<b><a href="https://arxiv.org/abs/2605.13664">HAIR: HADAR-Based Thermal Infrared Hyperspectral Image Restoration</a></b> · <em>IEEE TIP</em><br>
+<b><a href="https://arxiv.org/abs/2605.13664">HAIR: HADAR-Based Thermal Infrared Hyperspectral Image Restoration</a></b><br>
 <em><b>Cheng Dai</b><sup>&#42;</sup>, Jiale Lin<sup>&#42;</sup>, Bingxuan Song, Yifei Chen, Jiashuo Chen, Xin Yuan, and Fanglin Bao</em><br>
 A physics-driven restoration framework for ground-based thermal-infrared hyperspectral images. It combines HADAR rendering with spectral calibration and TeX decompose-synthesize restoration, based on the radiative transfer equation.<br>
 <a href="https://arxiv.org/abs/2605.13664">Paper</a> · <a href="https://github.com/jialelin2007/HAIR">Homepage</a>
